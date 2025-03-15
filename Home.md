@@ -1,1 +1,1 @@
-Welcome to the SuperEZ wiki!
+🚧`施工中`🚧
