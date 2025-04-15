@@ -5,7 +5,7 @@
 * [首页](./Home)
 * [快速开始](./快速开始)
 * **文档**
-  * [安装说明](./安装说明)
+  * [功能文档](./功能文档)
   * [API文档](./API文档)
 * **项目**
   * [贡献指南](./贡献指南)
@@ -16,7 +16,7 @@
 * [Home](./Home-en)
 * [Quick Start](./Quick-Start)
 * **Documentation**
-  * [Installation](./Installation)
+  * [Function Reference](./Function-Reference)
   * [API Reference](./API-Reference)
 * **Project**
   * [Contributing](./Contributing)
