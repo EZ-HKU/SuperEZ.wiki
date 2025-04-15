@@ -21,5 +21,9 @@ SuperLoad：​一键下载所有课程文件，节省您的时间和精力。
 - [常见问题](./常见问题)
 - [贡献指南](./贡献指南)
 
+## 测试beta版
+欢迎大家来帮忙测试我们的最新版。
+
+网址：https://chromewebstore.google.com/detail/superez-beta/kffehjmlbhgpikfjekbanbjlhlkpplic
 ## 最新动态
 - [2025-04-14] Wiki初始化
